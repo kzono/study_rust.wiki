@@ -20,6 +20,8 @@ rustfmt,clippy は公式ツールで tarpaulin は非公式なツール。
 
 C++と違って rust だとメモリ関係のテストは不要？
 
+# [[オブジェクト指向と Rust|OO_Rust]]
+# 関数型プログラミングと Rust|fp_Rust]]
 
 # rust のREPL と jupyter notebook のカーネル
 * [EvCxR Jupyter Kernel](https://github.com/google/evcxr/tree/master/evcxr_jupyter)

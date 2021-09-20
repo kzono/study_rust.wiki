@@ -12,9 +12,11 @@ Welcome to the study_rust wiki!
 
 CIを考えると、unit test をローカルで実行し、テストをパスした段階で git push する。そのタイミングで統合テスト、必要に応じてシステムテストを行う。
 git push のときに、
- - フォーマットチェック
- - 静的解析
- - カバレッジ
+ - フォーマットチェック：rustfmt
+ - 静的解析：clippy
+ - カバレッジ:kcov
+
+rustfmt,clippy は公式ツールで kcov は非公式なツール。
 
 C++と違って rust だとメモリ関係のテストは不要？
 

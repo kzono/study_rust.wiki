@@ -14,9 +14,9 @@ CIを考えると、unit test をローカルで実行し、テストをパス�
 git push のときに、
  - フォーマットチェック：rustfmt
  - 静的解析：clippy
- - カバレッジ:kcov
+ - カバレッジ:tarpaulin
 
-rustfmt,clippy は公式ツールで kcov は非公式なツール。
+rustfmt,clippy は公式ツールで tarpaulin は非公式なツール。
 
 C++と違って rust だとメモリ関係のテストは不要？
 

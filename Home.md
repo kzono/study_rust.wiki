@@ -12,7 +12,7 @@ Welcome to the study_rust wiki!
 
 CIを考えると、unit test をローカルで実行し、テストをパスした段階で git push する。そのタイミングで統合テスト、必要に応じてシステムテストを行う。
 git push のときに、
- - フォーマットチェック：rustfmt
+ - [[フォーマットチェック：rustfmt|tool_rstfmt]]
  - 静的解析：clippy
  - カバレッジ:tarpaulin
 

@@ -13,7 +13,7 @@ Welcome to the study_rust wiki!
 CIを考えると、unit test をローカルで実行し、テストをパスした段階で git push する。そのタイミングで統合テスト、必要に応じてシステムテストを行う。
 git push のときに、
  - [[フォーマットチェック：rustfmt|tool_rstfmt]]
- - 静的解析：clippy
+ - [[静的解析：clippy|tool_clippy]]
  - カバレッジ:tarpaulin
 
 rustfmt,clippy は公式ツールで tarpaulin は非公式なツール。

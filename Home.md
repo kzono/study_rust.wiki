@@ -23,6 +23,7 @@ C++と違って rust だとメモリ関係のテストは不要？
 # [[オブジェクト指向と Rust|OO_Rust]]
 # [[関数型プログラミングと Rust|fp_Rust]]
 # [[ジェネリックプログラミングと Rust|generics_Rust]]
+# [[学習に役立つサイト|study_rust_info]]
 # rust のREPL と jupyter notebook のカーネル
 * [EvCxR Jupyter Kernel](https://github.com/google/evcxr/tree/master/evcxr_jupyter)
 * [RustのREPL "evcxr" を使ってみた](https://qnighy.hatenablog.com/entry/2018/09/29/190000)

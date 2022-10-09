@@ -21,6 +21,7 @@ git push のときに、
 ## actix-web
 - [RustのWebフレームワークで実現する“爆速アプリ開発”「こういうのやりたい」がすぐできる、actix-webの活用](https://logmi.jp/tech/articles/326777)
 - [Rustで始めるWebアプリケーション](https://atmarkit.itmedia.co.jp/ait/series/29483/)
+- [Actix-Web 日本語チュートリアル](https://rustify.me/get-started-with-actix-web/)
 ## axum
 - []()
 

@@ -16,6 +16,15 @@ git push のときに、
  - [[静的解析：clippy|tool_clippy]]
  - [[カバレッジ:tarpaulin|tool_tarpaulin]]
 
+# Rust によるWebアプリケーション開発
+- [RustでWebアプリケーションのバックエンドを開発するには ─ 型システムの堅牢性と柔軟性を業務システムにも！](https://eh-career.com/engineerhub/entry/2022/09/12/093000)
+## actix-web
+- [RustのWebフレームワークで実現する“爆速アプリ開発”「こういうのやりたい」がすぐできる、actix-webの活用](https://logmi.jp/tech/articles/326777)
+- [Rustで始めるWebアプリケーション](https://atmarkit.itmedia.co.jp/ait/series/29483/)
+## axum
+- []()
+
+
 rustfmt,clippy は公式ツールで tarpaulin は非公式なツール。
 
 C++と違って rust だとメモリ関係のテストは不要？

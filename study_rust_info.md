@@ -14,7 +14,7 @@
 
 ## 組み込み
 - 本家（公式）[組込み機器](https://www.rust-lang.org/ja/what/embedded)
-- [](https://tomoyuki-nakabayashi.github.io/book/)
+- [The Embedded Rust Book](https://tomoyuki-nakabayashi.github.io/book/)
 
 # 日本語書籍
  - [プログラミングRust 第2版](https://www.oreilly.co.jp/books/9784873119786/)

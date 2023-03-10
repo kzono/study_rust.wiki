@@ -6,6 +6,16 @@
 - [Rust on Exercism](https://exercism.org/tracks/rust)
 - [Rust exercises](https://github.com/chikoski/rust-exercises)
 
+## Web Assembly
+ - 本家（公式）[Web­Assembly](https://www.rust-lang.org/ja/what/wasm)
+ - MDN[Rust から WebAssembly にコンパイルする](https://developer.mozilla.org/ja/docs/WebAssembly/Rust_to_wasm)
+ - [Rust🦀 and WebAssembly](https://moshg.github.io/rustwasm-book-ja/#rust-and-webassembly)]
+ - [WebAssembly 入門](https://wasm-dev-book.netlify.app/hello-wasm.html)
+
+## 組み込み
+- 本家（公式）[組込み機器](https://www.rust-lang.org/ja/what/embedded)
+- [](https://tomoyuki-nakabayashi.github.io/book/)
+
 # 日本語書籍
  - [プログラミングRust 第2版](https://www.oreilly.co.jp/books/9784873119786/)
  - [実践Rust入門](https://gihyo.jp/book/2019/978-4-297-10559-4)

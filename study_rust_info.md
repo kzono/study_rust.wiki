@@ -5,3 +5,13 @@
 - 演習問題 [Rustlings](https://github.com/rust-lang/rustlings)
 - [Rust on Exercism](https://exercism.org/tracks/rust)
 - [Rust exercises](https://github.com/chikoski/rust-exercises)
+
+# 日本語書籍
+ - [プログラミングRust 第2版](https://www.oreilly.co.jp/books/9784873119786/)
+ - [実践Rust入門](https://gihyo.jp/book/2019/978-4-297-10559-4)
+ - [実践Rustプログラミング入門 ](https://www.shuwasystem.co.jp/book/9784798061702.html)
+## Web系
+ - []()
+ - []()
+ ## 組み込み系
+- [基礎から学ぶ 組込みRust](https://www.c-r.com/book/detail/1403)　kindle版あり

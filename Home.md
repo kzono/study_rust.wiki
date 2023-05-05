@@ -1,5 +1,7 @@
 Welcome to the study_rust wiki!
 
+- [Rustの実用性が理解できる図を作成してみた 〜C/C++/Java/JS/Python/Go/TS/Elixirとの比較〜](https://zenn.dev/hinastory/articles/7857427ea390c5)
+
 # Ubuntu へ rust の開発環境をインストール
  * [Install Rust](https://www.rust-lang.org/tools/install)
  * [rustup で Rust コンパイラーを簡単インストール](https://qiita.com/chikoski/items/b6461367e8c3875bb235)
